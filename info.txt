@@ -1,1 +1,1 @@
-"This file contains additional information." 
+"This file contains additional information and more details." 
